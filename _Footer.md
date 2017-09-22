@@ -1,1 +1,1 @@
-IRC: [gitter](https://gitter.im/nem-toolchain/Lobby) | Website: [Nem blockchain](https://nem.io)
+Website: [Nem blockchain](https://nem.io) | IRC: [Gitter chat](https://gitter.im/nem-toolchain/Lobby)
