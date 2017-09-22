@@ -4,4 +4,4 @@ Welcome to the [nem-toolchain](https://github.com/r8d8/nem-toolchain) wiki!
 
 ## Q4 2017
 
-* Vanity address generation (CPU & GPU, custom rules support)
+* Vanity address generation with custom rules support (CPU & GPU)
