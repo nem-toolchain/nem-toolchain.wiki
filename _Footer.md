@@ -1,1 +1,1 @@
-Project: [nem-toolchain](https://github.com/r8d8/nem-toolchain) | IRC: [Gitter chat](https://gitter.im/nem-toolchain/Lobby)
+Project: [nem-toolchain](https://github.com/r8d8/nem-toolchain) | IRC: [gitter](https://gitter.im/nem-toolchain/Lobby)
