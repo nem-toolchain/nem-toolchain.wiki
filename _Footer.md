@@ -1,1 +1,1 @@
-Site: [nem-toolchain](https://git.io/nemtool) | Project: [Github repository](https://github.com/r8d8/nem-toolchain) | IRC: [Gitter chat](https://gitter.im/nem-toolchain/Lobby)
+[Github repository](https://github.com/nem-toolchain/nem-toolchain) | [Project website](https://git.io/nemtool) | [Gitter chat](https://gitter.im/nem-toolchain/Lobby)
