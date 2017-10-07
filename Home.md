@@ -8,7 +8,7 @@ Welcome to the [nem-toolchain](https://github.com/r8d8/nem-toolchain) wiki! Here
 
 * Full compatability with [NEM NIS API](https://bob.nem.ninja/docs/)
 * Vanity address generation with time estimates (CPU & GPU)
-* Simple wallets encrypted by passwords (*.wlt)
+* Simple wallets encrypted by passwords (NanoWallet's `*.wlt`)
 * Encrypt & verify messages
 
 ## 2018'Q1
