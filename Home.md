@@ -13,4 +13,4 @@ Welcome to the [nem-toolchain](https://github.com/r8d8/nem-toolchain) wiki! Here
 
 ## 2018'Q1
 
-* Full-fledged NEM Developer Kit for [Go](https://golang.org)
+* Full-fledged NEM Developer Kit for [Go language](https://golang.org)
