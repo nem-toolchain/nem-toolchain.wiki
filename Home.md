@@ -8,10 +8,10 @@ Here you can find all technical aspects related to the project.
 
 ## 2017'Q4
 
-* Provide full compatibility with [NEM NIS API](https://bob.nem.ninja/docs/)
-* Simple wallets encrypted by passwords (NanoWallet's `*.wlt`)
-* Vanity address generation with time estimates (CPU & GPU)
+* Provide full compatibility with [NEM NIS API](https://bob.nem.ninja/docs/).
+* Simple wallets encrypted by passwords (NanoWallet's `*.wlt`).
+* Vanity address generation with time estimates (CPU & GPU).
 
 ## 2018'Q1
 
-* Full-fledged NEM Developer Kit for [Go language](https://golang.org)
+* Full-fledged NEM Developer Kit for [Go language](https://golang.org).
