@@ -2,6 +2,3 @@
 
 - [[Home]]
 
-### Help
-- [Website](https://git.io/nemtool)
-- [Gitter chat](https://gitter.im/nem-toolchain/Lobby)
