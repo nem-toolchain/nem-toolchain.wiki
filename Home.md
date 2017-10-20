@@ -6,12 +6,12 @@ Here you can find all technical aspects related to the project.
 
 # Roadmap
 
-## 2017'Q4
+## Q4'2017
 
 * Provide full compatibility with [NEM NIS API](https://bob.nem.ninja/docs/).
 * Simple wallets encrypted by passwords ([NanoWallet](https://github.com/NemProject/NanoWallet) compatible `*.wlt`).
 * Vanity address generation with time estimates (CPU & GPU).
 
-## 2018'Q1
+## Q1'2018
 
 * Full-fledged NEM Developer Kit for [Go language](https://golang.org).
