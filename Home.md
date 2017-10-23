@@ -8,7 +8,7 @@ Here you can find all technical aspects related to the project.
 
 ## Q4'2017
 
-* Provide full compatibility with [NEM NIS API](https://bob.nem.ninja/docs/).
+* Provide full compatibility with [NEM NIS API](https://bob.nem.ninja/docs/):
   * [Account related requests](https://bob.nem.ninja/docs/#account-related-requests).
   * [Block chain related requests](https://bob.nem.ninja/docs/#block-chain-related-requests).
   * [Node related requests](https://bob.nem.ninja/docs/#node-related-requests).
