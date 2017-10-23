@@ -10,10 +10,10 @@ Here you can find all technical aspects related to the project.
 
 * Provide full compatibility with [NEM NIS API](https://bob.nem.ninja/docs/).
   * [Account related requests](https://bob.nem.ninja/docs/#account-related-requests).
-  * [Block chain related requests](https://bob.nem.ninja/docs/#block-chain-related-requests)
-  * [Node related requests](https://bob.nem.ninja/docs/#node-related-requests)
-  * [Namespaces and Mosaics](https://bob.nem.ninja/docs/#namespaces-and-mosaics)
-  * [Initiating transactions](https://bob.nem.ninja/docs/#initiating-transactions)
+  * [Block chain related requests](https://bob.nem.ninja/docs/#block-chain-related-requests).
+  * [Node related requests](https://bob.nem.ninja/docs/#node-related-requests).
+  * [Namespaces and Mosaics](https://bob.nem.ninja/docs/#namespaces-and-mosaics).
+  * [Initiating transactions](https://bob.nem.ninja/docs/#initiating-transactions).
 * Simple wallets encrypted by passwords ([NanoWallet](https://github.com/NemProject/NanoWallet) compatible `*.wlt`).
 * Vanity address generation with time estimates (~~CPU &~~ GPU).
 
