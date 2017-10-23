@@ -15,4 +15,4 @@ Here you can find all technical aspects related to the project.
 ## Q1'2018
 
 * Full-fledged NEM Developer Kit for [Go language](https://golang.org).
-* [Catapult release](https://forum.nem.io/t/stories-from-the-dev-front-memoir/2641) features full compatibility.
+* Full compatibility with [new Catapult release](https://forum.nem.io/t/stories-from-the-dev-front-memoir/2641).
