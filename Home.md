@@ -16,3 +16,7 @@ Here you can find all technical aspects related to the project.
 
 * Full compatibility with [new Catapult release](https://forum.nem.io/t/stories-from-the-dev-front-memoir/2641).
 * Full-fledged NEM Developer Kit for [Go language](https://golang.org).
+
+# Useful links
+
+* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained).
