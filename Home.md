@@ -10,7 +10,7 @@ Here you can find all technical aspects related to the project.
 
 * Provide full compatibility with [NEM NIS API](https://bob.nem.ninja/docs/).
 * Simple wallets encrypted by passwords ([NanoWallet](https://github.com/NemProject/NanoWallet) compatible `*.wlt`).
-* Vanity address generation with time estimates (CPU & GPU).
+* Vanity address generation with time estimates (~~CPU~~ & GPU).
 
 ## Q1'2018
 
