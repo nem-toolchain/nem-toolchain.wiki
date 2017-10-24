@@ -15,7 +15,7 @@ Here you can find all technical aspects related to the project.
   * [Namespaces and Mosaics](https://bob.nem.ninja/docs/#namespaces-and-mosaics)
   * [Initiating transactions](https://bob.nem.ninja/docs/#initiating-transactions)
 * Vanity address generation with time estimates (~~CPU &~~ GPU).
-* Lightwallet export format (`*json`).
+* [Lightwallet](https://blog.nem.io/lightwallet/) export format (`*json`).
 
 ## Q1'2018
 
