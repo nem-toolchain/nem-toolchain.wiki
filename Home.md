@@ -28,5 +28,5 @@ Here you can find all technical aspects related to the project.
 
 # Useful links
 
-* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained).
+* [[Cli usage tricks|Usage-tricks]].
 * [Go Bootcamp](http://www.golangbootcamp.com/book/) - everything you need to know to get started with Go.
