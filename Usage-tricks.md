@@ -7,13 +7,13 @@ TBD
 Generate a new account and pack it into a wallet file:
 
 ```console
-CHAIN=testnet nem account generate --strip | nem wallet generate > new_account.wlt
+nem account generate --strip | nem wallet generate > new_account.wlt
 ```
 
 Generate a new account, then pack in wallet and finally show public address:
 
 ```console
-CHAIN=testnet nem account generate --strip | \
+nem account generate --strip | \
 { nem wallet generate > new_account.wlt; CHAIN=testnet nem account info --address-only}
 ``` 
 
