@@ -25,3 +25,4 @@ Here you can find all technical aspects related to the project.
 # Useful links
 
 * Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained).
+* Everything you need to know to get started with Go - [Go Bootcamp](http://www.golangbootcamp.com/book/).
