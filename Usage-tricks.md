@@ -6,7 +6,7 @@ Generate a new account and pack it into a wallet file:
 CHAIN=testnet nem account generate --strip | nem wallet generate > new_account.wlt
 ```
 
-Generate a new account -> pack in wallet -> show public address:
+Generate a new account, then pack in wallet and finally show public address:
 
 ```console
 CHAIN=testnet nem account generate --strip | \
