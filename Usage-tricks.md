@@ -1,4 +1,4 @@
-### Wallet one-liners:
+# Wallet one-liners
 
 Generate a new account and pack it into a wallet file:
 
