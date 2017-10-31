@@ -24,6 +24,11 @@ func NewExample(label string) *Example {
 	return &Example{label}
 }
 
+// main interface(s), try to keep the lowest amount of interfaces per file when possible
+type Member interface {
+	Greeting() string 
+}
+
 // main type(s), try to keep the lowest amount of structs per file when possible
 type Example struct {
 	Label string
