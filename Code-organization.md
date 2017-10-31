@@ -36,7 +36,7 @@ func (ex *Example) Greeting() string {
 
 // list of private (non-exported) methods
 func (ex *Example) dump() string {
-	dump(ex)
+	return dump(ex)
 }
 
 // list of private functions
