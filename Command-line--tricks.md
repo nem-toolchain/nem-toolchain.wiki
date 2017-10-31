@@ -1,4 +1,4 @@
-### Wallet oprations
+### Wallet operations
 
 * create account and pack it into wallet file
 ```bash
