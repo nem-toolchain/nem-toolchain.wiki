@@ -10,7 +10,7 @@ Generate a new account and pack it into a wallet file:
 nem account generate --strip | nem wallet generate > new_account.wlt
 ```
 
-Generate a new account, then show public address and pack in a wallet in parallel:
+Generate a new account, then show public address and pack in a wallet:
 
 ```console
 nem account generate --strip | \
