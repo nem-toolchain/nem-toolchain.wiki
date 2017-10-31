@@ -1,7 +1,7 @@
 Here is some command-line magis with `nem-toolchain`:
 
 * create account and pack it into wallet file
-```
+```bash
 CHAIN=testnet nem account generate --strip | nem wallet generate > new_account.wlt
 ```
 
