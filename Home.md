@@ -24,7 +24,7 @@ Here you can find all technical aspects related to the project.
 
 # Development specific topics
 
-* [Code organization rules](https://github.com/nem-toolchain/nem-toolchain/wiki/Code-organization).
+* [Code organization rules](https://github.com/nem-toolchain/nem-toolchain/wiki/Code-organization-rules).
 
 # Useful links
 
