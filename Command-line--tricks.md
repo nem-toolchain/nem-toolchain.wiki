@@ -1,4 +1,4 @@
-### Wallet operations
+### Wallet console one-liners:
 
 Generate a new account and pack it into a wallet file:
 
