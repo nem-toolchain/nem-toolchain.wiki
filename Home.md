@@ -24,7 +24,7 @@ Here you can find all technical aspects related to the project.
 
 # Development specific topics
 
-* [[Recommended way|Code-organization-rules]] to organize the code.
+* [[Recommended way|Code-rules]] to organize the code.
 
 # Useful links
 
