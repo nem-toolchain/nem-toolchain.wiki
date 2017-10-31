@@ -1,17 +1,20 @@
 ### Wallet operations
 
-* create account and pack it into wallet file
-```bash
+Generate a new account and pack it into a wallet file:
+
+```console
 CHAIN=testnet nem account generate --strip | nem wallet generate > new_account.wlt
 ```
 
-* generate new account -> create wallet -> show found address:
-```bash
+Generate a new account -> pack in wallet -> show public address:
+
+```console
 CHAIN=testnet nem account generate --strip | \
-{ nem wallet generate > new_account.wlt; CHAIN=testnet nem account info --address-only}
+{ nem wallet generate > new_account.wlt; nem account info --address-only}
 ``` 
 
-* read wallet file and show account's address
-```bash
-nem wallet read < new_account.wlt | CHAIN=testnet nem account info --address-only
+Read wallet file and extract an account public address:
+
+```console
+nem wallet read < new_account.wlt | nem account info --address-only
 ```
