@@ -10,11 +10,11 @@ Generate a new account and pack it into a wallet file:
 nem account generate --strip | nem wallet generate > new_account.wlt
 ```
 
-Generate a new account, then pack in wallet and finally show public address:
+Generate a new account, then pack in wallet and show public address in parallel:
 
 ```console
 nem account generate --strip | \
-{ nem wallet generate > new_account.wlt; CHAIN=testnet nem account info --address-only}
+{ CHAIN=testnet nem account info --address-only; nem wallet generate > new_account.wlt }
 ``` 
 
 Read wallet file and extract an account public address:
