@@ -1,4 +1,4 @@
-Here is some command-line magis with `nem-toolchain`:
+## Wallet oprations
 
 * create account and pack it into wallet file
 ```bash
