@@ -28,5 +28,5 @@ Here you can find all technical aspects related to the project.
 
 # Useful links
 
-* [[Cli usage tricks|Usage-tricks]].
+* Command-line interface [[usage tricks|Usage-tricks]].
 * [Go Bootcamp](http://www.golangbootcamp.com/book/) - everything you need to know to get started with Go.
