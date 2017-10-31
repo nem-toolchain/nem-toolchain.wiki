@@ -1,6 +1,4 @@
-# Console one-liners
-
-## Wallet
+# Wallet
 
 Generate a new account and pack it into a wallet file:
 
