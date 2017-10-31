@@ -2,5 +2,5 @@
 
 - [[Home]]
 - [[Code rules|Code-rules]]
-- [[Command line tricks|Command line tricks]]
+- [[Command line tricks|Command-line--tricks]]
 
