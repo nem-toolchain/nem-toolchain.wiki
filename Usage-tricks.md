@@ -1,8 +1,8 @@
-# Account
+## Account
 
 TBD
 
-# Wallet
+## Wallet
 
 Generate a new account and pack it into a wallet file:
 
@@ -10,7 +10,7 @@ Generate a new account and pack it into a wallet file:
 nem account generate --strip | nem wallet generate > new_account.wlt
 ```
 
-Generate a new account, then show public address and pack in wallet in parallel:
+Generate a new account, then pack in wallet and show public address in parallel:
 
 ```console
 nem account generate --strip | \
@@ -23,6 +23,6 @@ Read wallet file and extract an account public address:
 nem wallet read < new_account.wlt | CHAIN=testnet nem account info --address-only
 ```
 
-# Useful links
+## Useful links
 
 * Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained).
