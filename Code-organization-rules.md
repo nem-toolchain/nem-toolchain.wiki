@@ -1,6 +1,6 @@
 Recommended way to organize the code:
 
-```
+```go
 package example
 
 // list of packages to import
