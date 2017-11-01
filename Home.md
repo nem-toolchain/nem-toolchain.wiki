@@ -30,3 +30,4 @@ Here you can find all technical aspects related to the project.
 
 * Command-line interface [[usage tricks|Usage-tricks]].
 * [Go Bootcamp](http://www.golangbootcamp.com/book/) - everything you need to know to get started with Go.
+* [[_])](https://i.imgur.com/4y8f0.jpg)
