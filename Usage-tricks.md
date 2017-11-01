@@ -48,4 +48,4 @@ CHAIN=testnet nem account info <<< $(nem wallet decode <new_account.wlt)
 
 ## Useful links
 
-* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained).
+* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained) ([:crystal_ball:](https://i.imgur.com/4y8f0g.jpg)).
