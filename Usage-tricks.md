@@ -13,7 +13,7 @@ nem account generate --strip > secret && CHAIN=testnet nem account info <(secret
 
 ## Vanity address
 
-Find an account address without even numbers and with the prefix defined with the help of brace expansion mechanism for `testnet`:
+Find an account address without even numbers and with a prefix defined with the help of brace expansion mechanism for `testnet`:
 
 ```console
 CHAIN=testnet nem account vanity --exclude 246 T{A,B}{C,D}___-{3,5,7}{3,5,7}{3,5,7}
