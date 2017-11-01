@@ -24,7 +24,7 @@ CHAIN=testnet nem account vanity --exclude 246 T{AC,BD}___-{3,5,7}{3,5,7}{3,5,7}
 Generate a new account, then show public address and pack the generated private key into a wallet file:
 
 ```console
-nem account generate --strip | \
+nem account generate --strip |\
 { CHAIN=testnet nem account info --address-only; nem wallet generate >new_account.wlt }
 ``` 
 
