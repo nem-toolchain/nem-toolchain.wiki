@@ -5,7 +5,7 @@ Show account's details by a randomly generated private key for `testnet`:
 ```console
 nem account generate --strip | CHAIN=testnet nem account info
 ```
-Or via a 'secret file':
+Or by using an intermediate `secret` file to store the private key:
 
 ```console
 nem account generate --strip > secret && CHAIN=testnet nem account info <(secret)
