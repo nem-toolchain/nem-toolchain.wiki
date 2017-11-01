@@ -20,7 +20,7 @@ nem account generate --strip | \
 Read wallet file and extract an account public address:
 
 ```console
-nem wallet read < new_account.wlt | CHAIN=testnet nem account info --address-only
+CHAIN=testnet nem account info --address-only $(nem wallet read < new_account.wlt)
 ```
 
 ## Useful links
