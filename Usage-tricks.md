@@ -14,7 +14,7 @@ nem account generate --strip >secret && CHAIN=testnet nem account info <secret
 You how just check account's details for every given private key, for example for zero one:
 
 ```console
-CHAIN=testnet nem account info <<< $(printf "%0.s0" {0..63})
+CHAIN=testnet nem account info <<< $(printf "0%0.s" {0..63})
 ```
 
 ## Vanity address
