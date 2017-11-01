@@ -1,16 +1,5 @@
 ## Account
 
-Show account's details by a randomly generated private key for `testnet`:
-
-```console
-nem account generate --strip | CHAIN=testnet nem account info
-```
-Or by using an intermediate `secret` file to store the private key:
-
-```console
-nem account generate --strip >secret && CHAIN=testnet nem account info <secret
-```
-
 How to check account's details for zero private key for `testnet`:
 
 ```console
@@ -48,4 +37,4 @@ CHAIN=testnet nem account info <<< $(nem wallet decode <new_account.wlt)
 
 ## Useful links
 
-* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained) ([:crystal_ball:](https://i.imgur.com/4y8f0g.jpg)).
+* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained) [:crystal_ball:](https://i.imgur.com/4y8f0g.jpg).
