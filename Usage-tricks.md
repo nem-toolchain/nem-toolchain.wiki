@@ -25,4 +25,4 @@ nem account generate --strip |\
 
 ## Useful links
 
-* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained) [:crystal_ball:](https://i.imgur.com/4y8f0g.jpg).
+* Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained) [:crystal_ball:](https://i.imgur.com/4y8f0g.jpg)
