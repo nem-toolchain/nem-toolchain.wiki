@@ -34,6 +34,12 @@ Extract a private key from a wallet file and show the detailed account info in m
 nem wallet read <new_account.wlt | CHAIN=testnet nem account info
 ```
 
+Or with the help of the process substitution mechanism:
+
+```console
+CHAIN=testnet nem account info <(nem wallet read <new_account.wlt)
+```
+
 ## Useful links
 
 * Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained).
