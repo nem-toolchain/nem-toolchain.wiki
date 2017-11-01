@@ -23,12 +23,6 @@ nem account generate --strip |\
 { CHAIN=testnet nem account info --address-only; nem wallet encode >new_account.wlt; }
 ``` 
 
-Decode a private key from a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
-
-```console
-CHAIN=testnet nem account info <<< $(nem wallet decode <new_account.wlt)
-```
-
 ## Useful links
 
 * Article series [Bash One-Liners Explained](http://www.catonmat.net/series/bash-one-liners-explained) [:crystal_ball:](https://i.imgur.com/4y8f0g.jpg).
