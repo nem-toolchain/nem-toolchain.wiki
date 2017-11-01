@@ -21,14 +21,14 @@ CHAIN=testnet nem account vanity --exclude 246 T{A,B}{C,D}___-{3,5,7}{3,5,7}{3,5
 
 ## Wallet
 
-Generate a new account, then show public address and pack it into a wallet file:
+Generate a new account, then show public address and pack the generated private key into a wallet file:
 
 ```console
 nem account generate --strip | \
 { CHAIN=testnet nem account info --address-only; nem wallet generate >new_account.wlt }
 ``` 
 
-Read a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
+Extract a private key from a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
 
 ```console
 nem wallet read <new_account.wlt | CHAIN=testnet nem account info
