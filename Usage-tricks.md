@@ -1,26 +1,37 @@
 ## Account
 
-TBD
+Show account's details by a randomly generated private key for `testnet`:
+
+```console
+nem account generate --strip | CHAIN=testnet nem account info
+```
+Or from a 'secret file':
+
+```console
+nem account generate --strip > secret && CHAIN=testnet nem account info <(secret)
+```
+
+## Vanity address
+
+Find an account address without even numbers and with the prefix defined with the help of brace expansion mechanism for `testnet`:
+
+```console
+CJAIN=testnet nem account vanity --exclude 246 T{A,B}{C,D}___-{3,5,7}{3,5,7}{3,5,7}
+```
 
 ## Wallet
 
-Generate a new account and pack it into a wallet file:
-
-```console
-nem account generate --strip | nem wallet generate > new_account.wlt
-```
-
-Generate a new account, then show public address and pack in a wallet:
+Generate a new account, then show public address and pack it into a wallet file:
 
 ```console
 nem account generate --strip | \
 { CHAIN=testnet nem account info --address-only; nem wallet generate > new_account.wlt }
 ``` 
 
-Read wallet file and extract an account public address:
+Read a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
 
 ```console
-CHAIN=testnet nem account info --address-only $(nem wallet read < new_account.wlt)
+nem wallet read < new_account.wlt | CHAIN=testnet nem account info
 ```
 
 ## Useful links
