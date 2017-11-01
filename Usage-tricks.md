@@ -26,12 +26,6 @@ nem account generate --strip |\
 Decode a private key from a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
 
 ```console
-nem wallet decode <new_account.wlt | CHAIN=testnet nem account info
-```
-
-Or without piping at all:
-
-```console
 CHAIN=testnet nem account info <<< $(nem wallet decode <new_account.wlt)
 ```
 
