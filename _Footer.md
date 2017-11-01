@@ -1,1 +1,1 @@
-[Github repository](https://github.com/nem-toolchain/nem-toolchain) | [Gitter chat](https://gitter.im/nem-toolchain/Lobby) | [User manual](https://git.io/nemtool) | [NEM blockchain](https://nem.io)
+[Github repository](https://github.com/nem-toolchain/nem-toolchain) | [Gitter chat](https://gitter.im/nem-toolchain/Lobby) | [User manual](https://git.io/nemtool) | [NEM project](https://nem.io)
