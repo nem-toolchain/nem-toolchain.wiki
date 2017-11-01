@@ -11,6 +11,12 @@ Or by using an intermediate `secret` file to store the private key:
 nem account generate --strip >secret && CHAIN=testnet nem account info <secret
 ```
 
+You how just check account's details for every given private key, for example for zero one:
+
+```console
+CHAIN=testnet nem account info <<< $(printf "%0.s0" {0..63})
+```
+
 ## Vanity address
 
 Find an account address without even numbers and with a prefix defined with the help of brace expansion mechanism for `testnet`:
