@@ -11,7 +11,7 @@ Or by using an intermediate `secret` file to store the private key:
 nem account generate --strip >secret && CHAIN=testnet nem account info <secret
 ```
 
-You how just check account's details for every given private key, for example for zero one:
+How check account's details for zero private key:
 
 ```console
 CHAIN=testnet nem account info <<< $(printf "0%0.s" {0..63})
