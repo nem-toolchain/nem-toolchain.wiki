@@ -31,7 +31,7 @@ Generate a new account, then show public address and pack the generated private 
 
 ```console
 nem account generate --strip |\
-{ CHAIN=testnet nem account info --address-only; nem wallet pack >new_account.wlt }
+{ CHAIN=testnet nem account info --address-only; nem wallet create >new_account.wlt }
 ``` 
 
 Extract a private key from a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
@@ -43,7 +43,7 @@ nem wallet read <new_account.wlt | CHAIN=testnet nem account info
 Or without piping at all:
 
 ```console
-CHAIN=testnet nem account info <<< $(nem wallet unpack <new_account.wlt)
+CHAIN=testnet nem account info <<< $(nem wallet extract <new_account.wlt)
 ```
 
 ## Useful links
