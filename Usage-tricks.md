@@ -37,7 +37,7 @@ nem account generate --strip |\
 Extract a private key from a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
 
 ```console
-nem wallet read <new_account.wlt | CHAIN=testnet nem account info
+nem wallet extract <new_account.wlt | CHAIN=testnet nem account info
 ```
 
 Or without piping at all:
