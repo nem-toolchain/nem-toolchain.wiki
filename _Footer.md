@@ -1,1 +1,1 @@
-[Github repository](https://github.com/nem-toolchain/nem-toolchain) | [Project website](https://git.io/nemtool) | [Gitter chat](https://gitter.im/nem-toolchain/Lobby)
+[Project website](https://git.io/nemtool) | [Gitter chat](https://gitter.im/nem-toolchain/Lobby) | [Github repository](https://github.com/nem-toolchain/nem-toolchain)
