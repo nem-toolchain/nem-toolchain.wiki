@@ -14,7 +14,7 @@ nem account generate --strip >secret && CHAIN=testnet nem account info <secret
 How to check account's details for zero private key for `testnet`:
 
 ```console
-CHAIN=testnet nem account info <<< $(printf "0%0.s" {0..63})
+CHAIN=testnet nem account info <<< $(printf "0%0.s" {1..64})
 ```
 
 ## Vanity address
