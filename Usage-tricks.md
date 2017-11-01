@@ -31,7 +31,7 @@ Generate a new account, then show public address for `testnet` and encode the ge
 
 ```console
 nem account generate --strip |\
-{ CHAIN=testnet nem account info --address-only; nem wallet encode >new_account.wlt }
+{ CHAIN=testnet nem account info --address-only; nem wallet encode >new_account.wlt; }
 ``` 
 
 Decode a private key from a wallet file and show the detailed account info in multi-line pretty format for `testnet`:
