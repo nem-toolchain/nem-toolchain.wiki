@@ -40,10 +40,10 @@ Extract a private key from a wallet file and show the detailed account info in m
 nem wallet read <new_account.wlt | CHAIN=testnet nem account info
 ```
 
-Or with the help of the process substitution mechanism:
+Or without piping at all:
 
 ```console
-CHAIN=testnet nem account info <(nem wallet read <new_account.wlt)
+CHAIN=testnet nem account info <<< $(nem wallet read <new_account.wlt)
 ```
 
 ## Useful links
