@@ -17,7 +17,7 @@ Here you can find all technical aspects related to the project.
 * Vanity address generation with time estimates (~~CPU &~~ GPU).
 * [Lightwallet](https://blog.nem.io/lightwallet/) export format (`*json`).
 
-## Q1'2018
+## Q2'2018
 
 * Full compatibility with [new Catapult release](https://forum.nem.io/t/stories-from-the-dev-front-memoir/2641).
 * Full-fledged NEM Developer Kit for [Go language](https://golang.org).
