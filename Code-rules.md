@@ -19,14 +19,14 @@ var (
 	nonExportedVar = "hidden"
 )
 
-// list of public (exported) functions
-func NewExample(label string) *Example {
-	return &Example{label}
-}
-
 // main type(s), try to keep the lowest amount of structs per file when possible
 type Example struct {
 	Label string
+}
+
+// list of public (exported) functions
+func NewExample(label string) *Example {
+	return &Example{label}
 }
 
 // list of public (exported) methods
