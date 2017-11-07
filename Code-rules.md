@@ -1,3 +1,5 @@
+The code should be read sequentially from beginning to end as a good prose, for code it means grouping logic from main high-level concepts to particular low-level details.  In the rest, we simply follow the [S.O.L.I.D principals](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
+
 Recommended way to organize the code:
 
 ```go
