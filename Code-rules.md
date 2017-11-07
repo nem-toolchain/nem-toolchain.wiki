@@ -24,22 +24,24 @@ type Example struct {
 	Label string
 }
 
-// list of public (exported) functions
+// list of public (exported) functions grouped by types
 func NewExample(label string) *Example {
 	return &Example{label}
 }
 
-// list of public (exported) methods
+// list of public (exported) methods grouped by types
 func (ex *Example) Greeting() string {
 	return fmt.Sprintf("Example: %s", u.Label)
 }
 
-// list of private (non-exported) methods
+// list of private (non-exported) methods grouped by types
 func (ex *Example) dump() string {
 	return dump(ex)
 }
 
-// list of private functions
+...
+
+// list of general private functions
 func dump(ins interface{}) string {
 	return fmt.Sprintf("%#v", ins)
 }
