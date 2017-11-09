@@ -24,9 +24,9 @@ Here you can find all technical aspects related to the project.
 
 # Development specific topics
 
-* [[Recommended way|Code-rules]] to organize the code.
+* [[Recommended way|CodeRules]] to organize the code.
 
 # Useful links
 
-* Command-line interface [[usage tricks|Usage-tricks]].
+* Command-line interface [[usage tricks|UsageTricks]].
 * [Go Bootcamp](http://www.golangbootcamp.com/book/) - everything you need to know to get started with Go.
