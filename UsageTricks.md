@@ -30,8 +30,7 @@ Generate a new account, then show public address for `testnet` and encode the ge
 
 ```console
 $ nem account generate --strip |\
-    tee >(CHAIN=testnet nem account info --address) |\
-    nem wallet encode >new_account.wlt
+    tee >(CHAIN=testnet nem account info --address) | nem wallet encode >new_account.wlt
 TBD
 ``` 
 
