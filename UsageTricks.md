@@ -29,8 +29,9 @@ Private key: 1799b2ae394394cab12f55691f84ff023b85680d6a63293a1435e4dc715d2a80
 Generate a new account, then show public address for `testnet` and encode the generated private key into a wallet file:
 
 ```console
-nem account generate --strip |\
+$ nem account generate --strip |\
 { CHAIN=testnet nem account info --address-only; nem wallet encode >new_account.wlt; }
+TBD
 ``` 
 
 ## Useful links
