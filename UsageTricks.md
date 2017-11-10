@@ -3,7 +3,11 @@
 How to check account's details for zero private key for `testnet`:
 
 ```console
-CHAIN=testnet nem account info <<< $(printf "00%0.s" {1..32})
+$ CHAIN=testnet nem account info <<< $(printf "00%0.s" {1..32})
+----
+Address: TBONKW-COWBZY-ZB2I5J-D3LSDB-QVBYHB-757VN3-SKPP
+Public key: 462ee976890916e54fa825d26bdd0235f5eb5b6a143c199ab0ae5ee9328e08ce
+Private key: 0000000000000000000000000000000000000000000000000000000000000000
 ```
 
 ## Vanity address
@@ -11,7 +15,13 @@ CHAIN=testnet nem account info <<< $(printf "00%0.s" {1..32})
 Find an account address without even numbers and with a prefix defined with the help of brace expansion mechanism for `testnet`:
 
 ```console
-CHAIN=testnet nem account vanity --exclude 246 T{AC,BD}___-{3,5,7}{3,5,7}{3,5,7}
+$ CHAIN=testnet nem account vanity --exclude 246 T{AC,BD}___-{3,5,7}{3,5,7}{3,5,7}
+Calculate accounts rate... 17951 accounts/sec
+Estimate search times: 1m25s (50%), 3m17s (80%), 9m26s (99.9%)
+----
+Address: TBDF3Z-533RGJ-ILZHAV-QAHWQW-HEPHNX-EKBZSJ-BAPJ
+Public key: 6c481bbfd701ae17b663f4a913388c4c770f5c919e07f274c5cfc5c82072bce7
+Private key: 1799b2ae394394cab12f55691f84ff023b85680d6a63293a1435e4dc715d2a80
 ```
 
 ## Wallet
