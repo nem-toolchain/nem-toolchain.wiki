@@ -28,8 +28,7 @@ Search three accounts and show only founded public addresses for `testnet`:
 
 ```console
 $ export CHAIN=testnet;\
-    nem account vanity -n 3 --strip _{AC,BD} |\
-    nem account info --address
+    nem account vanity -n 3 --strip _{AC,BD} | nem account info --address
 TBD5PM-3BDFKD-3HJCPK-Z7URVR-OQDLG3-VUGK7B-NOTU
 TBDW7Y-7DSJPD-AXMXWR-C5OZW5-LSOCQO-U77KSW-DAGC
 TBDIVE-7JRBIB-CSGUWP-CMZFJP-7ATMIU-CADFZY-YHFI
