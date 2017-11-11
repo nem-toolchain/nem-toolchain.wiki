@@ -24,7 +24,7 @@ Public key: 26f2c37010c518940f3fd538bc939506afeed95d51b24feaded8060dcf29b54b
 Private key: 7c61104582e15b8a7c64dc0a59869f520a1dae01b6b0b6d23cdfb9c5ef9ff0c9
 ```
 
-Search several accounts and redirect founded private keys to another `account info` command:
+Search several accounts and redirect founded private keys to `account info`:
 
 ```console
 $ CHAIN=testnet nem account vanity -n 3 --strip --exclude 246 T{AC,BD}___-{3,5,7} |\
