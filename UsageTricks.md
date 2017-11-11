@@ -24,7 +24,7 @@ Public key: 26f2c37010c518940f3fd538bc939506afeed95d51b24feaded8060dcf29b54b
 Private key: 7c61104582e15b8a7c64dc0a59869f520a1dae01b6b0b6d23cdfb9c5ef9ff0c9
 ```
 
-Search three accounts and show only founded addresses for `testnet`:
+Search three accounts and show only founded public addresses for `testnet`:
 
 ```console
 $ CHAIN=testnet; nem account vanity -n 3 --strip _{AC,BD} | nem account info --address
@@ -35,11 +35,11 @@ TBDIVE-7JRBIB-CSGUWP-CMZFJP-7ATMIU-CADFZY-YHFI
 
 ## (TBD) Wallet
 
-Generate a new account, then show public address for `testnet` and encode the generated private key into a wallet file:
+Generate a new account, then show public address and encode the generated private key into a wallet file for `testnet`:
 
 ```console
-$ nem account generate --strip |\
-    tee >(CHAIN=testnet nem account info --address) | nem wallet encode >new_account.wlt
+$ CHAIN=testnet; nem account generate --strip |\
+    tee >(nem account info --address) | nem wallet encode --name "a test" >new_account.wlt
 TBD
 ``` 
 
