@@ -35,7 +35,7 @@ TBDIVE-7JRBIB-CSGUWP-CMZFJP-7ATMIU-CADFZY-YHFI
 
 ## (TBD) Wallet
 
-Generate a new account, then show public address and encode the generated private key into a wallet file for `testnet`:
+Generate a new account, then show public address and encode the generated private key into a wallet file with name `a test` for `testnet`:
 
 ```console
 $ CHAIN=testnet; nem account generate --strip | tee >(nem account info --address) |\
