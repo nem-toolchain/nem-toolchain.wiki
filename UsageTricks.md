@@ -15,22 +15,23 @@ Private key: 0000000000000000000000000000000000000000000000000000000000000000
 Find an account address without even numbers and with a prefix defined with the help of brace expansion mechanism for `testnet`:
 
 ```console
-$ CHAIN=testnet nem account vanity --exclude 246 T{AC,BD}___-{3,5,7}{3,5,7}{3,5,7}
-Calculate accounts rate... 17951 accounts/sec
-Estimate search times: 1m25s (50%), 3m17s (80%), 9m26s (99.9%)
+$ CHAIN=testnet nem account vanity --exclude 246 T{AC,BD}___-{3,5,7}
+Calculate accounts rate... 16327 accounts/sec
+Estimate search times: 1s (50%), 2s (80%), 6s (99.9%)
 ----
-Address: TBDF3Z-533RGJ-ILZHAV-QAHWQW-HEPHNX-EKBZSJ-BAPJ
-Public key: 6c481bbfd701ae17b663f4a913388c4c770f5c919e07f274c5cfc5c82072bce7
-Private key: 1799b2ae394394cab12f55691f84ff023b85680d6a63293a1435e4dc715d2a80
+Address: TACSNF-3ITTWF-TKSONO-M7KEY7-DEVVBB-75UDNO-XDAC
+Public key: 26f2c37010c518940f3fd538bc939506afeed95d51b24feaded8060dcf29b54b
+Private key: 7c61104582e15b8a7c64dc0a59869f520a1dae01b6b0b6d23cdfb9c5ef9ff0c9
 ```
-Or combine several commands together:
+
+Or combined with `account info`:
 
 ```console
-$ CHAIN=testnet nem account vanity -n 3 --strip --exclude 246 T{AC,BD} |\
+$ CHAIN=testnet nem account vanity -n 3 --strip --exclude 246 T{AC,BD}___-{3,5,7} |\
     xargs -I % sh -c "CHAIN=testnet nem account info --address <<< %"
-TACEPO-QCZQKJ-YXJNBZ-XSC5FM-BZYLCK-MYSVDE-WKU7
-TBDWB3-IERWUE-I5WG7T-F5UBGY-5HYA3M-XDXZTN-FPKG
-TACJEM-MPOX3P-CWXGXX-EIBANP-ADSX5Q-PVV3RU-R5CT
+TBD5PM-3BDFKD-3HJCPK-Z7URVR-OQDLG3-VUGK7B-NOTU
+TBDW7Y-7DSJPD-AXMXWR-C5OZW5-LSOCQO-U77KSW-DAGC
+TBDIVE-7JRBIB-CSGUWP-CMZFJP-7ATMIU-CADFZY-YHFI
 ```
 
 ## Wallet
