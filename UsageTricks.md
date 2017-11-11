@@ -26,7 +26,7 @@ Private key: 1799b2ae394394cab12f55691f84ff023b85680d6a63293a1435e4dc715d2a80
 Or combine several commands together:
 
 ```console
-$ CHAIN=testnet nem account vanity --strip -n 3 --exclude 246 T{AC,BD} |\
+$ CHAIN=testnet nem account vanity -n 3 --strip --exclude 246 T{AC,BD} |\
     xargs -L 1 -I % sh -c "CHAIN=testnet nem account info --address <<< %"
 TACEPO-QCZQKJ-YXJNBZ-XSC5FM-BZYLCK-MYSVDE-WKU7
 TBDWB3-IERWUE-I5WG7T-F5UBGY-5HYA3M-XDXZTN-FPKG
