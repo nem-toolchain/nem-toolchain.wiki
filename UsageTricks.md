@@ -38,8 +38,8 @@ TBDIVE-7JRBIB-CSGUWP-CMZFJP-7ATMIU-CADFZY-YHFI
 Generate a new account, then show public address and encode the generated private key into a wallet file for `testnet`:
 
 ```console
-$ CHAIN=testnet; nem account generate --strip |\
-    tee >(nem account info --address) | nem wallet encode --name "a test" >new_account.wlt
+$ CHAIN=testnet; nem account generate --strip | tee >(nem account info --address) |\
+    nem wallet encode --name "a test" >new_account.wlt
 TBD
 ``` 
 
