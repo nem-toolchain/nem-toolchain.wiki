@@ -36,12 +36,13 @@ TACKIG-64DFJU-MBASZZ-75GX3B-66IXXD-KBUWXD-XS3U
 
 ## (TBD) Wallet
 
-Generate a new account, then encode generated private key into a wallet file with name `a test` for `testnet`:
+Generate a new account, then encode generated private key into a wallet and additionally show public address for `testnet`:
 
 ```console
 $ export CHAIN=testnet;\
     nem account generate --strip |\
-    nem wallet encode --name "a test" --password $SECRET >new_account.wlt
+    nem wallet encode --name "a test" --password $SECRET |\
+    tee >new_account.wlt | base64 --decode | grep address
 TBD
 ``` 
 
