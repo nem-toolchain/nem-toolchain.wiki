@@ -23,6 +23,15 @@ Address: TBDF3Z-533RGJ-ILZHAV-QAHWQW-HEPHNX-EKBZSJ-BAPJ
 Public key: 6c481bbfd701ae17b663f4a913388c4c770f5c919e07f274c5cfc5c82072bce7
 Private key: 1799b2ae394394cab12f55691f84ff023b85680d6a63293a1435e4dc715d2a80
 ```
+or combine several commands together:
+
+```console
+> CHAIN=testnet nem account vanity --strip -n 3 --exclude 246 T{AC,BD} |\
+    xargs -L 1 -I % sh -c "CHAIN=testnet nem account info --address <<< %"
+TACEPO-QCZQKJ-YXJNBZ-XSC5FM-BZYLCK-MYSVDE-WKU7
+TBDWB3-IERWUE-I5WG7T-F5UBGY-5HYA3M-XDXZTN-FPKG
+TACJEM-MPOX3P-CWXGXX-EIBANP-ADSX5Q-PVV3RU-R5CT
+```
 
 ## Wallet
 
