@@ -27,8 +27,7 @@ Private key: 7c61104582e15b8a7c64dc0a59869f520a1dae01b6b0b6d23cdfb9c5ef9ff0c9
 More practical use-case, how to search three accounts and show only founded addresses for `testnet`:
 
 ```console
-$ CHAIN=testnet &&\
-    nem account vanity -n 3 --strip _{AC,BD} | nem account info --address
+$ CHAIN=testnet; nem account vanity -n 3 --strip _{AC,BD} | nem account info --address
 TBD5PM-3BDFKD-3HJCPK-Z7URVR-OQDLG3-VUGK7B-NOTU
 TBDW7Y-7DSJPD-AXMXWR-C5OZW5-LSOCQO-U77KSW-DAGC
 TBDIVE-7JRBIB-CSGUWP-CMZFJP-7ATMIU-CADFZY-YHFI
