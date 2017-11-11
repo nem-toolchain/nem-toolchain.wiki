@@ -33,7 +33,7 @@ TBDW7Y-7DSJPD-AXMXWR-C5OZW5-LSOCQO-U77KSW-DAGC
 TBDIVE-7JRBIB-CSGUWP-CMZFJP-7ATMIU-CADFZY-YHFI
 ```
 
-## Wallet
+## (TBD) Wallet
 
 Generate a new account, then show public address for `testnet` and encode the generated private key into a wallet file:
 
