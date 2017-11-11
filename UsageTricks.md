@@ -41,8 +41,8 @@ Generate a new account, then encode generated private key into a wallet and addi
 ```console
 $ export CHAIN=testnet;\
     nem account generate --strip |\
-    nem wallet encode --name "a test" --password $SECRET |\
-    tee >new_account.wlt | base64 --decode | grep address
+    nem wallet encode --name "a test" --password $SECRET | tee >new_account.wlt |\
+    base64 --decode | grep address
 TBD
 ``` 
 
