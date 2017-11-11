@@ -39,7 +39,7 @@ Generate a new account, then show public address and encode the generated privat
 
 ```console
 $ CHAIN=testnet; nem account generate --strip | tee >(nem account info --address) |\
-    nem wallet encode --name "a test" >new_account.wlt
+    nem wallet encode --name "a test" --password $SECRET >new_account.wlt
 TBD
 ``` 
 
