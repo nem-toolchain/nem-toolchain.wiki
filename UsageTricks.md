@@ -27,7 +27,7 @@ Or combine several commands together:
 
 ```console
 $ CHAIN=testnet nem account vanity -n 3 --strip --exclude 246 T{AC,BD} |\
-    xargs -L 1 -I % sh -c "CHAIN=testnet nem account info --address <<< %"
+    xargs -I % sh -c "CHAIN=testnet nem account info --address <<< %"
 TACEPO-QCZQKJ-YXJNBZ-XSC5FM-BZYLCK-MYSVDE-WKU7
 TBDWB3-IERWUE-I5WG7T-F5UBGY-5HYA3M-XDXZTN-FPKG
 TACJEM-MPOX3P-CWXGXX-EIBANP-ADSX5Q-PVV3RU-R5CT
