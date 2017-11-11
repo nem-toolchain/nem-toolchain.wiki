@@ -23,7 +23,7 @@ Address: TBDF3Z-533RGJ-ILZHAV-QAHWQW-HEPHNX-EKBZSJ-BAPJ
 Public key: 6c481bbfd701ae17b663f4a913388c4c770f5c919e07f274c5cfc5c82072bce7
 Private key: 1799b2ae394394cab12f55691f84ff023b85680d6a63293a1435e4dc715d2a80
 ```
-or combine several commands together:
+Or combine several commands together:
 
 ```console
 > CHAIN=testnet nem account vanity --strip -n 3 --exclude 246 T{AC,BD} |\
