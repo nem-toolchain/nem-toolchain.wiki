@@ -22,8 +22,8 @@ var (
 )
 
 // list of generic public (exported) functions
-func IsExample(ins interface{}) bool {
-        _, err := int.(Example)
+func IsExample(i interface{}) bool {
+        _, err := i.(Example)
 	return err != nil
 }
 
