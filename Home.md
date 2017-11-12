@@ -15,7 +15,7 @@ Here you can find all technical aspects related to the project.
   * [Namespaces and Mosaics](https://bob.nem.ninja/docs/#namespaces-and-mosaics)
   * [Initiating transactions](https://bob.nem.ninja/docs/#initiating-transactions)
 * Vanity address generation with time estimates (~~CPU &~~ GPU).
-* [NanoWallet](https://github.com/NemProject/NanoWallet)'s compatible wallet format (`*.wlt`).
+* [NanoWallet](https://github.com/NemProject/NanoWallet)'s compatible [[wallet format (`*.wlt`)|WalletFormat]].
 
 ## Q2'2018
 
@@ -25,7 +25,6 @@ Here you can find all technical aspects related to the project.
 # Development specific topics
 
 * [[Recommended way|CodeRules]] to organize the code.
-* [[Wallet file|WalletFormat]] format.
 
 # Useful links
 
