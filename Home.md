@@ -25,6 +25,7 @@ Here you can find all technical aspects related to the project.
 # Development specific topics
 
 * [[Recommended way|CodeRules]] to organize the code.
+* [[Wallet file|WalletFormat]] format.
 
 # Useful links
 
