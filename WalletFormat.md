@@ -24,8 +24,8 @@ Decoded from base64 wallet file:
 ```
 
 ## Encoding
-Wallet file contains 32 byte private jkey encoded using [AES-256]() cipher in [CBC mode]()
-Field child contains "alike" BIP32 derived accounts, 
+Wallet file contains 32 byte private jkey encoded using [AES-256]() cipher in [CBC mode]().
+Field `child` contains "alike" BIP32 derived accounts. 
 
 > Note:
 > `nem-toolchain` omits generation of `child` section. 
