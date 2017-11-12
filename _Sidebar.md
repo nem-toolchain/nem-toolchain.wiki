@@ -3,4 +3,5 @@
 - [[Home]]
 - [[CodeRules]]
 - [[UsageTricks]]
+- [[WalletFormat]]
 
