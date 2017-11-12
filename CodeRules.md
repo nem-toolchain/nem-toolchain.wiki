@@ -21,6 +21,12 @@ var (
 	nonExportedVar = "hidden"
 )
 
+// list of generic public (exported) functions
+func IsExample(ins interface{}) bool {
+        _, err := int.(Example)
+	return err != nil
+}
+
 // main type(s), try to keep the lowest amount of structs per file when possible
 type Example struct {
 	Label string
@@ -41,9 +47,7 @@ func (ex *Example) dump() string {
 	return dump(ex)
 }
 
-...
-
-// list of general private functions
+// list of generic private functions
 func dump(ins interface{}) string {
 	return fmt.Sprintf("%#v", ins)
 }
