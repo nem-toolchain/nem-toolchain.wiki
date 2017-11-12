@@ -22,7 +22,8 @@ Decoded from base64 wallet file:
   }
 }
 ```
-##Encoding
+
+## Encoding
 Wallet file contains 32 byte private jkey encoded using [AES-256]() cipher in [CBC mode]()
 Field child contains "alike" BIP32 derived accounts, 
 
