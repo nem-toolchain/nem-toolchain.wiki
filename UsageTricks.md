@@ -48,4 +48,4 @@ TBD
 
 ## Useful links
 
-* [WalletController](https://github.com/NemProject/NemCommunityClient/blob/master/nem-client-api/src/main/java/org/nem/ncc/controller/WalletController.java#L194)'s lightwallet export impl. from NemCommunityClient project.
+* [Export in lightwallet format](https://github.com/NemProject/NemCommunityClient/blob/master/nem-client-api/src/main/java/org/nem/ncc/controller/WalletController.java#L194) from NemCommunityClient (NCC).
