@@ -23,5 +23,12 @@ We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compati
 
 ## Encoding
 
-Wallet file contains 32 byte private jkey encoded using [AES-256]() cipher in [CBC mode]().
-Field `child` contains "alike" BIP32 derived accounts. 
+As a first step every give password
+
+### Test vectors
+
+???
+
+## Useful links
+
+* [Export in lightwallet format](https://github.com/NemProject/NemCommunityClient/blob/master/nem-client-api/src/main/java/org/nem/ncc/controller/WalletController.java#L194) from NemCommunityClient (NCC).
