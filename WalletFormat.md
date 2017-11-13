@@ -30,7 +30,7 @@ As a first step for every give password calculated a 32-byte derived key as a re
 Empty test vector:
 
 * **password** - empty string
-* **derived key** - TBD
+* **derived key** - `c63750c62c700d20b5364524cfde0a7c5077b17092edfdffe13705e646ed8aae`
 * **private key** - `0000000000000000000000000000000000000000000000000000000000000000`
 * **initial vector (iv)** - `00000000000000000000000000000000`
 * **encrypted** - `90dcb3aabfe1df18dca68f94a2e2d38a16cec6c272b135da009c33e35c63dda43872a1e5eb5bf1d82ffde96df7196f62`
