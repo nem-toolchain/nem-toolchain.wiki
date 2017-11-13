@@ -18,6 +18,8 @@ We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compati
 }
 ```
 
+Wallet can contain several accounts at the same time!
+
 ## Encoding
 
 Wallet file contains 32 byte private jkey encoded using [AES-256]() cipher in [CBC mode]().
