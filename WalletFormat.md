@@ -35,7 +35,7 @@ Empty test vector:
 * **initial vector (iv)** - `00000000000000000000000000000000`
 * **encrypted** - `90dcb3aabfe1df18dca68f94a2e2d38a16cec6c272b135da009c33e35c63dda43872a1e5eb5bf1d82ffde96df7196f62`
 
-Test vector for example given before:
+Test vector for early given example:
 
 * **password** - `12345`
 * **derived key** - `ad40ae7b162ebe4744ecba9e509648c0fad29fce4efe3a625dcce969e253722a`
