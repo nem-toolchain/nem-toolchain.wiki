@@ -37,7 +37,7 @@ Empty test vector:
 
 Test vector for example given before:
 
-* **Password** - `12345`
+* **password** - `12345`
 * **derived key** - TBD
 * **Private key** - `6945c1c5db2aba903a18d12d9c5401fdbdb6eec8d3807455856a1f98f83b5880`
 * **Initial vector (iv)** - `846e971d8deb3d02f80876119cc30f43`
