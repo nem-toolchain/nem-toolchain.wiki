@@ -18,13 +18,13 @@ We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compati
 }
 ```
 
-Wallet can contain several accounts at the same time!
+> Note:
+> Wallet can contain several accounts at the same time.
+
+> Note:
+> We omit generation of `child` element, this can be done automatically by NanoWallet during import procedure.
 
 ## Encoding
 
 Wallet file contains 32 byte private jkey encoded using [AES-256]() cipher in [CBC mode]().
 Field `child` contains "alike" BIP32 derived accounts. 
-
-> Note:
-> `nem-toolchain` omits generation of `child` section. 
-> This can be done inside NanoWallet during wallet file import.
