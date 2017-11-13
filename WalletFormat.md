@@ -4,7 +4,7 @@ We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compati
 
 ```json
 {
-  "name": "Some name",
+  "name": "An example",
   "accounts": {
     "0": {
       "brain": false,
