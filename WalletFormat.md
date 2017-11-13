@@ -1,4 +1,4 @@
-We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compatible wallet as [Base64-encoded](https://en.wikipedia.org/wiki/Base64) JSON file (`*.wlt`) which contains a 32-bytes private key encoded with AES (Rijndael) cipher in CBC mode with PKCS7 padding and a 128-bit block size (`AES-128/CBC/PKCS7Padding`).
+We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compatible wallet as [Base64-encoded](https://en.wikipedia.org/wiki/Base64) JSON file (`*.wlt`) which contains a 32-byte private key encoded with AES (Rijndael) cipher in CBC mode with PKCS7 padding and a 128-bit block size (`AES-128/CBC/PKCS7Padding`).
 
 ## Structure
 
@@ -23,11 +23,23 @@ We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compati
 
 ## Encoding
 
-As a first step every give password
+As a first step for every give password calculated a 32-byte derived key as a result of 20 times recursively applied KECCAK-256 hash function.
 
 ### Test vectors
 
-???
+Empty test vector:
+
+* **password** - empty string
+* **private key** - 0000000000000000000000000000000000000000000000000000000000000000
+* **initial vector (iv)** - 00000000000000000000000000000000
+* **encrypted** - 90dcb3aabfe1df18dca68f94a2e2d38a16cec6c272b135da009c33e35c63dda43872a1e5eb5bf1d82ffde96df7196f62
+
+Test vector for example given before:
+
+* **Password** - 12345
+* **Private key** - 6945c1c5db2aba903a18d12d9c5401fdbdb6eec8d3807455856a1f98f83b5880
+* **Initial vector (iv)** - 846e971d8deb3d02f80876119cc30f43
+* **Encoded** - 14e980dcd411d27aed5431c7a4f9afbf036df2bfc3d9fdaeb23281c6d08902017c71c34cd5653defc38bc889be1b473a
 
 ## Useful links
 
