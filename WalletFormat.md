@@ -1,10 +1,10 @@
-## Wallet file structure
-[Nano-wallet](https://github.com/NemProject/NanoWallet)  provides files (with extension `*.wlt`) wich contains private key encoded by AES cipher, with some additional info. 
-All info packed into JSON format which then encoded using `base64`.
+We support 100% [NanoWallet](https://github.com/NemProject/NanoWallet)'s compatible wallet [Base64-encoded](https://en.wikipedia.org/wiki/Base64) file format (`*.wlt`) which contains a private key encoded with AES (Rijndael) cipher in CBC mode with PKCS7 padding and a 128-bit key (`AES/CBC/PKCS7Padding`).
 
 ## Structure
-Decoded from base64 wallet file:
-```
+
+Decoded from  wallet file:
+
+```json
 {
   "privateKey": "",
   "name": "Some arbitrary name",
@@ -24,6 +24,7 @@ Decoded from base64 wallet file:
 ```
 
 ## Encoding
+
 Wallet file contains 32 byte private jkey encoded using [AES-256]() cipher in [CBC mode]().
 Field `child` contains "alike" BIP32 derived accounts. 
 
