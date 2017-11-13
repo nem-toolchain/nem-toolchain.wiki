@@ -19,7 +19,7 @@ We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compati
 ```
 
 > Note:
-> Wallet can contain several accounts at the same time. We omit generation of `child` element (BIP-32 derived harvesting address), this can be done automatically by NanoWallet during import procedure.
+> Wallet can contain several accounts at the same time. We omit generation of `child` element (BIP-32 derived harvesting address), this can be done automatically during import procedure by NanoWallet.
 
 ## Encoding
 
