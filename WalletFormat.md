@@ -1,4 +1,4 @@
-We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compatible wallet as [Base64-encoded](https://en.wikipedia.org/wiki/Base64) JSON file (`*.wlt`) which contains a private key encoded with AES (Rijndael) cipher in CBC mode with PKCS7 padding and a 128-bit block size (`AES/CBC/PKCS7Padding`).
+We support [NanoWallet](https://github.com/NemProject/NanoWallet)'s 100% compatible wallet as [Base64-encoded](https://en.wikipedia.org/wiki/Base64) JSON file (`*.wlt`) which contains a private key encoded with AES (Rijndael) cipher in CBC mode with PKCS7 padding and a 128-bit block size (`AES-128/CBC/PKCS7Padding`).
 
 ## Structure
 
